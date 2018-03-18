@@ -1,1 +1,1 @@
-Welcome to the SmartPrinter-HW-IO wiki!
+대구소프트웨어 고등학교 2017년 2학기 1학년 나르샤 **'스마트 프린터'** 팀에서 만든 하드웨어 코드입니다.
